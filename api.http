@@ -1,0 +1,19 @@
+### Create Order
+POST http://localhost:8080/order
+Content-Type: application/json
+
+{
+  "customer_name": "Alice",
+  "total": 123.45
+}
+
+### List Orders
+GET http://localhost:8080/order
+
+### GraphQL ListOrders
+POST http://localhost:8080/graphql
+Content-Type: application/json
+
+{
+  "query": "{ ListOrders { id customer_name total created_at } }"
+}
