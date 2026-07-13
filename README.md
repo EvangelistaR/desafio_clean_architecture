@@ -1,26 +1,26 @@
-# Desafio Clean Architecture
+# Clean Architecture Challenge
 
-## Execução
+## Running
 
-Use o comando único:
+Use the single command:
 
 ```bash
 docker compose up --build
 ```
 
-## Serviços
+## Services
 
 - REST + GraphQL: `http://localhost:8080`
 - gRPC: `localhost:50051`
 
 ## Endpoints
 
-- `GET /order` - lista pedidos
-- `POST /order` - cria um pedido
-- `POST /graphql` - GraphQL com a query `ListOrders`
+- `GET /order` - list orders
+- `POST /order` - create an order
+- `POST /graphql` - GraphQL endpoint wth the `ListOrders` query
 
-## Observações
+## Notes
 
-- O banco Postgres é provisionado pelo Docker Compose.
-- A migração em `cmd/app/migrations` é aplicada automaticamente na inicialização da aplicação.
-- A aplicação espera o Postgres ficar saudável antes de iniciar.
+- The Postgres database is provisioned by Docker Compose.
+- The migration in cmd/app/migrations is applied automatically at application startup.
+- The application waits for Postgres to be healthy before starting.
